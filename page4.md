@@ -7,10 +7,10 @@ Photo 2
 Photo 3 
 > ![image](assets/img/tour/IMG_6055.jpeg)
 
-Photo 4 
+Photo 4 ***
 > ![image](assets/img/tour/IMG_6062.jpeg)
 
-Photo 5 
+Photo 5 ***
 > ![image](assets/img/tour/IMG_6066.jpeg)
 
 Photo 6 
@@ -22,7 +22,7 @@ Photo 7
 Photo 8 
 > ![image](assets/img/tour/IMG_6129.jpeg)
 
-Photo 9 
+Photo 9 ***
 > ![image](assets/img/tour/IMG_6136.jpeg)
 
 Photo 10 
@@ -31,7 +31,7 @@ Photo 10
 Photo 11 
 > ![image](assets/img/tour/IMG_6143.jpeg)
 
-Photo 12 
+Photo 12 ***
 > ![image](assets/img/tour/IMG_6160.jpeg)
 
 Photo 13 
@@ -49,7 +49,7 @@ Photo 16
 Photo 17 
 > ![image](assets/img/tour/IMG_6303.jpeg)
 
-Photo 18 
+Photo 18 ***
 > ![image](assets/img/tour/IMG_6319.jpeg)
 
 Photo 19 
@@ -61,7 +61,7 @@ Photo 20
 Photo 21 
 > ![image](assets/img/tour/IMG_6392.jpeg)
 
-Photo 22 
+Photo 22 ***
 > ![image](assets/img/tour/IMG_6397.jpeg)
 
 Photo 23 
@@ -82,7 +82,7 @@ Photo 27
 Photo 28 
 > ![image](assets/img/tour/IMG_6548.jpeg)
 
-Photo 29 
+Photo 29 ***
 > ![image](assets/img/tour/IMG_6557.jpeg)
 
 Photo 30 
