@@ -103,6 +103,5 @@ Photo 34
 Photo 35 
 > ![image](assets/img/tour/IMG_6653.jpeg)
 
-[back](./)
 
 [back](./)
